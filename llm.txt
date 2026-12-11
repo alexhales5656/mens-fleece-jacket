@@ -2,7 +2,7 @@
 
 > How insulation placement across the chest, back, sleeves and sides changes the warmth, comfort and layering of a men’s jacket.
 
-Page: https://YOUR-PROJECT.vercel.app/
+Page: https://mens-fleece-jacket.vercel.app/
 
 ## Topics
 - Core insulation on chest and back
