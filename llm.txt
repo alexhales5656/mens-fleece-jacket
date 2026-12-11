@@ -1,0 +1,11 @@
+# Where Does Insulation Placement Affect Mens Jacket Warmth?
+
+> How insulation placement across the chest, back, sleeves and sides changes the warmth, comfort and layering of a men’s jacket.
+
+Page: https://YOUR-PROJECT.vercel.app/
+
+## Topics
+- Core insulation on chest and back
+- Lighter side panels and underarms
+- Sleeves and shoulders
+- Body mapping, stitching and layering
